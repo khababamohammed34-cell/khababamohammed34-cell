@@ -1,16 +1,18 @@
-## Hi there 👋
+# Local AI, made practical
 
-<!--
-**khababamohammed34-cell/khababamohammed34-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical Python guides and examples to make running AI models locally easier to explore.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [local-ai-starter-kit](https://github.com/khababamohammed34-cell/local-ai-starter-kit)
+Practical guides and Python examples for running AI models locally.
+
+## Current focus
+
+- Clear setup guides and hands-on Python examples
+- Exploring local model workflows
+- Making open-source projects easier to get started with
+
+## Connect
+
+Have a question or suggestion? Open an issue in [local-ai-starter-kit](https://github.com/khababamohammed34-cell/local-ai-starter-kit).
