@@ -1,18 +1,18 @@
-# Local AI, made practical
+# Building practical local AI resources
 
-I build practical Python guides and examples to make running AI models locally easier to explore.
+I’m developing a starter kit of clear Python guides and examples for exploring AI models locally.
 
 ## Featured project
 
 ### [local-ai-starter-kit](https://github.com/khababamohammed34-cell/local-ai-starter-kit)
-Practical guides and Python examples for running AI models locally.
+An early-stage project focused on practical setup guides and Python examples for local AI.
 
 ## Current focus
 
-- Clear setup guides and hands-on Python examples
-- Exploring local model workflows
-- Making open-source projects easier to get started with
+- Documenting local model setup
+- Creating small, runnable Python examples
+- Making each guide easy to follow
 
 ## Connect
 
-Have a question or suggestion? Open an issue in [local-ai-starter-kit](https://github.com/khababamohammed34-cell/local-ai-starter-kit).
+Have a question or idea? Open an issue in [local-ai-starter-kit](https://github.com/khababamohammed34-cell/local-ai-starter-kit).
